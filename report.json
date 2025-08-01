@@ -1,0 +1,282 @@
+{
+  "url": "https://badssl.com",
+  "headers": {},
+  "missing_headers": [
+    {
+      "header": "Strict-Transport-Security",
+      "why_it_matters": "Helps enforce HTTPS connections."
+    },
+    {
+      "header": "Content-Security-Policy",
+      "why_it_matters": "Prevents XSS by controlling allowed sources."
+    },
+    {
+      "header": "X-Content-Type-Options",
+      "why_it_matters": "Prevents MIME-sniffing attacks."
+    },
+    {
+      "header": "X-Frame-Options",
+      "why_it_matters": "Prevents clickjacking attacks."
+    },
+    {
+      "header": "Referrer-Policy",
+      "why_it_matters": "Controls how much referrer info is shared."
+    },
+    {
+      "header": "Permissions-Policy",
+      "why_it_matters": "Restricts browser features like camera, mic, etc."
+    }
+  ],
+  "https": true,
+  "tls": {
+    "tls_version": "TLSv1.2",
+    "cipher": [
+      "ECDHE-RSA-AES128-GCM-SHA256",
+      "TLSv1.2",
+      128
+    ],
+    "cert_subject": [],
+    "cert_expiry_date": null,
+    "cert_days_left": null
+  },
+  "subdomains_found": [
+    {
+      "subdomain": "www.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ]
+    },
+    {
+      "subdomain": "mail.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ]
+    },
+    {
+      "subdomain": "ftp.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ]
+    },
+    {
+      "subdomain": "api.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ]
+    },
+    {
+      "subdomain": "dev.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ]
+    },
+    {
+      "subdomain": "test.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ]
+    },
+    {
+      "subdomain": "m.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ]
+    },
+    {
+      "subdomain": "blog.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ]
+    },
+    {
+      "subdomain": "webmail.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ]
+    },
+    {
+      "subdomain": "smtp.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ]
+    },
+    {
+      "subdomain": "portal.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ]
+    },
+    {
+      "subdomain": "secure.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ]
+    },
+    {
+      "subdomain": "vpn.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ]
+    },
+    {
+      "subdomain": "shop.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ]
+    },
+    {
+      "subdomain": "www.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ],
+      "probe": {
+        "status_code": 200,
+        "final_url": "https://badssl.com/",
+        "reachable": true
+      }
+    },
+    {
+      "subdomain": "mail.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ],
+      "probe": {
+        "status_code": null,
+        "final_url": null,
+        "reachable": false
+      }
+    },
+    {
+      "subdomain": "ftp.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ],
+      "probe": {
+        "status_code": null,
+        "final_url": null,
+        "reachable": false
+      }
+    },
+    {
+      "subdomain": "api.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ],
+      "probe": {
+        "status_code": null,
+        "final_url": null,
+        "reachable": false
+      }
+    },
+    {
+      "subdomain": "dev.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ],
+      "probe": {
+        "status_code": null,
+        "final_url": null,
+        "reachable": false
+      }
+    },
+    {
+      "subdomain": "test.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ],
+      "probe": {
+        "status_code": null,
+        "final_url": null,
+        "reachable": false
+      }
+    },
+    {
+      "subdomain": "m.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ],
+      "probe": {
+        "status_code": null,
+        "final_url": null,
+        "reachable": false
+      }
+    },
+    {
+      "subdomain": "blog.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ],
+      "probe": {
+        "status_code": null,
+        "final_url": null,
+        "reachable": false
+      }
+    },
+    {
+      "subdomain": "webmail.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ],
+      "probe": {
+        "status_code": null,
+        "final_url": null,
+        "reachable": false
+      }
+    },
+    {
+      "subdomain": "smtp.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ],
+      "probe": {
+        "status_code": null,
+        "final_url": null,
+        "reachable": false
+      }
+    },
+    {
+      "subdomain": "portal.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ],
+      "probe": {
+        "status_code": null,
+        "final_url": null,
+        "reachable": false
+      }
+    },
+    {
+      "subdomain": "secure.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ],
+      "probe": {
+        "status_code": null,
+        "final_url": null,
+        "reachable": false
+      }
+    },
+    {
+      "subdomain": "vpn.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ],
+      "probe": {
+        "status_code": null,
+        "final_url": null,
+        "reachable": false
+      }
+    },
+    {
+      "subdomain": "shop.badssl.com",
+      "ips": [
+        "104.154.89.105"
+      ],
+      "probe": {
+        "status_code": null,
+        "final_url": null,
+        "reachable": false
+      }
+    }
+  ]
+}
